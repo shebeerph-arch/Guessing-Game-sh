@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script Language="JavaScript">
+        
+      n=Math.floor(Math.random() * 100) + 1;
+    
+    l=5;
+    
+    function guess(){
+    
+     if(l>0) { l--;alert("Number atempt balance:"+l);
+     
+        m=Number(document.getElementById("guessBox").value);
+        
+    if (n==m) {alert("correct answer");l=0;}
+    
+    else if(n<m){alert("Too high")}
+    
+    else{alert("Too low")}
+         
+     }}
+     function reset(){alert("restart");      n=Math.floor(Math.random() * 100) + 1;
+    l=5;}
+    
+    </script>
+    
+    <title>Guessing Game</title>
+</head>
+
+<body>
+
+    <center>
+        <h1>🎲 Guessing Game</h1>
+
+        <h3>INSTRUCTIONS</h3>
+        <p>Guess a number between 1 and 100</p>
+
+        <input type="number" id="guessBox">
+        <br><br>
+ 
+<button onclick="guess()">Check Guess</button>
+        <button onclick="reset()">Restart</button>
+
+        <h2 id="message"></h2>
+    </center>
+
+</body>
+</html>
